@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Corp. — Event Planning & Services | Blaine County</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"Poppins",sans-serif;background:#0a0a0a;color:#fff;overflow-x:hidden;}
+:root{--gold:#c9a84c;--gold2:#f0d080;--dark:#0a0a0a;--card:#111;--border:rgba(201,168,76,0.3);--dim:#9a9080;--purple:#7c3aed;--purpleL:#a78bfa;}
+::-webkit-scrollbar{width:5px;}::-webkit-scrollbar-thumb{background:var(--gold);border-radius:99px;}
+nav{position:fixed;top:0;left:0;right:0;z-index:999;display:flex;align-items:center;justify-content:space-between;padding:14px 60px;background:rgba(10,10,10,0.95);border-bottom:1px solid var(--border);backdrop-filter:blur(10px);}
+.nav-logo{font-family:"Anton",sans-serif;font-size:20px;letter-spacing:4px;color:var(--gold);}
+.nav-logo span{color:#fff;}
+.nav-links{display:flex;gap:24px;list-style:none;}
+.nav-links a{color:var(--dim);text-decoration:none;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;transition:color 0.2s;}
+.nav-links a:hover{color:var(--gold);}
+@media(max-width:768px){nav{padding:12px 20px;}.nav-links{display:none;}}
+header{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;background:radial-gradient(ellipse at top,rgba(201,168,76,0.18),transparent 65%),#000;position:relative;overflow:hidden;}
+header::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.05) 1px,transparent 1px);background-size:50px 50px;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 18px;border-radius:999px;border:1px solid var(--border);background:rgba(201,168,76,0.08);color:var(--gold);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;animation:fadeInDown 1s ease;}
+.logo-img{width:140px;height:140px;object-fit:contain;margin-bottom:20px;animation:fadeInDown 1.2s ease;filter:drop-shadow(0 0 30px rgba(201,168,76,0.5));}
+header h1{font-family:"Anton",sans-serif;font-size:clamp(50px,10vw,120px);letter-spacing:6px;color:#fff;text-shadow:0 0 60px rgba(201,168,76,0.4);animation:fadeInDown 1.4s ease;line-height:1;}
+header h1 span{color:var(--gold);}
+.hero-sub{font-size:13px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin:12px 0 4px;animation:fadeInUp 1.6s ease;}
+.hero-loc{font-size:11px;letter-spacing:3px;color:var(--dim);margin-bottom:20px;animation:fadeInUp 1.7s ease;}
+.hero-divider{width:100px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto 20px;}
+.hero-desc{font-size:14px;color:var(--dim);max-width:600px;line-height:1.8;margin-bottom:32px;animation:fadeInUp 1.8s ease;}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;animation:fadeInUp 2s ease;}
+.btn-gold{padding:13px 28px;background:linear-gradient(135deg,#8a6f2e,var(--gold));border:none;border-radius:8px;color:#000;font-size:12px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;transition:all 0.2s;box-shadow:0 6px 20px rgba(201,168,76,0.3);display:inline-flex;align-items:center;gap:8px;}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(201,168,76,0.45);}
+.btn-purple{padding:13px 28px;background:linear-gradient(135deg,#4c1d95,var(--purple));border:none;border-radius:8px;color:#fff;font-size:12px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;transition:all 0.2s;box-shadow:0 6px 20px rgba(124,58,237,0.3);display:inline-flex;align-items:center;gap:8px;}
+.btn-purple:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(124,58,237,0.45);}
+.btn-outline{padding:13px 28px;background:transparent;border:1px solid var(--border);border-radius:8px;color:var(--gold);font-size:12px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;transition:all 0.2s;}
+.btn-outline:hover{border-color:var(--gold);background:rgba(201,168,76,0.08);}
+section{padding:90px 60px;}
+@media(max-width:768px){section{padding:60px 20px;}}
+.sec-label{font-size:11px;font-weight:800;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;text-align:center;}
+.sec-label.purple{color:var(--purpleL);}
+.sec-title{font-family:"Anton",sans-serif;font-size:clamp(30px,5vw,54px);letter-spacing:4px;text-align:center;margin-bottom:14px;}
+.sec-title span{color:var(--gold);}
+.sec-title span.purple{color:var(--purpleL);}
+.sec-desc{text-align:center;color:var(--dim);font-size:13px;max-width:640px;margin:0 auto 50px;line-height:1.8;}
+.gold-line{width:70px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto 16px;}
+.purple-line{width:70px;height:2px;background:linear-gradient(90deg,transparent,var(--purpleL),transparent);margin:0 auto 16px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;max-width:1100px;margin:0 auto;}
+.card{background:var(--card);padding:28px;border-radius:14px;border:1px solid var(--border);transition:all 0.4s;transform:translateY(40px);opacity:0;position:relative;overflow:hidden;}
+.card::after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+.card.purple-card::after{background:linear-gradient(90deg,transparent,var(--purpleL),transparent);}
+.card.visible{transform:translateY(0);opacity:1;}
+.card:hover{transform:scale(1.03);border-color:var(--gold);box-shadow:0 14px 36px rgba(201,168,76,0.12);}
+.card.purple-card:hover{border-color:var(--purpleL);box-shadow:0 14px 36px rgba(124,58,237,0.15);}
+.card-icon{font-size:36px;margin-bottom:14px;}
+.card h3{font-family:"Anton",sans-serif;font-size:18px;letter-spacing:2px;color:var(--gold);margin-bottom:10px;}
+.card.purple-card h3{color:var(--purpleL);}
+.card p{font-size:12px;color:var(--dim);line-height:1.7;}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;}
+.tag{font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--gold);background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.2);padding:3px 9px;border-radius:999px;}
+.tag.purple{color:var(--purpleL);background:rgba(124,58,237,0.08);border-color:rgba(124,58,237,0.3);}
+.new-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 14px;border-radius:999px;background:rgba(124,58,237,0.15);border:1px solid rgba(124,58,237,0.4);color:var(--purpleL);font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;}
+#fivem{background:radial-gradient(ellipse at top,rgba(124,58,237,0.12),transparent 60%),#0a0a0a;position:relative;}
+#fivem::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(124,58,237,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(124,58,237,0.04) 1px,transparent 1px);background-size:50px 50px;}
+.event-showcase{max-width:900px;margin:40px auto 0;background:#111;border:1px solid rgba(124,58,237,0.3);border-radius:18px;padding:40px;position:relative;overflow:hidden;}
+.event-showcase::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--purpleL),transparent);}
+.event-showcase h3{font-family:"Anton",sans-serif;font-size:24px;letter-spacing:3px;color:var(--purpleL);margin-bottom:8px;text-align:center;}
+.event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:20px;}
+.ev-item{background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.2);border-radius:10px;padding:18px;text-align:center;}
+.ev-item .ei{font-size:26px;margin-bottom:8px;}
+.ev-item h4{font-family:"Anton",sans-serif;font-size:13px;letter-spacing:2px;color:var(--purpleL);margin-bottom:5px;}
+.ev-item p{font-size:11px;color:var(--dim);line-height:1.5;}
+#team{background:#111;}
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:900px;margin:0 auto;}
+.team-card{background:#0a0a0a;border:1px solid var(--border);border-radius:18px;padding:36px 28px;text-align:center;position:relative;overflow:hidden;transform:translateY(40px);opacity:0;transition:all 0.5s;}
+.team-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+.team-card.visible{transform:translateY(0);opacity:1;}
+.team-card:hover{border-color:var(--gold);box-shadow:0 16px 40px rgba(201,168,76,0.12);}
+.team-avatar{width:100px;height:100px;border-radius:50%;border:3px solid var(--gold);margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:44px;background:linear-gradient(135deg,#1a1a2e,#16213e);box-shadow:0 0 30px rgba(201,168,76,0.3);}
+.team-name{font-family:"Anton",sans-serif;font-size:22px;letter-spacing:3px;color:#fff;margin-bottom:4px;}
+.team-role{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;}
+.team-alias{font-size:10px;letter-spacing:2px;color:var(--dim);margin-bottom:16px;}
+.team-desc{font-size:12px;color:var(--dim);line-height:1.7;margin-bottom:16px;}
+.skill-bars{display:flex;flex-direction:column;gap:10px;text-align:left;}
+.sk-row{display:flex;flex-direction:column;gap:4px;}
+.sk-top{display:flex;justify-content:space-between;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--dim);}
+.sk-top span:last-child{color:var(--gold);}
+.sk-bar{height:4px;background:rgba(201,168,76,0.12);border-radius:999px;overflow:hidden;}
+.sk-fill{height:100%;border-radius:999px;}
+.fill-gold{background:linear-gradient(90deg,#8a6f2e,var(--gold));}
+.fill-purple{background:linear-gradient(90deg,#4c1d95,var(--purple));}
+.fill-green{background:linear-gradient(90deg,#166534,#22c55e);}
+#contact-sec{background:radial-gradient(ellipse at center,rgba(201,168,76,0.1),transparent 70%),#0a0a0a;text-align:center;padding:100px 20px;}
+.contact-box{max-width:580px;margin:0 auto;}
+.contact-box h2{font-family:"Anton",sans-serif;font-size:clamp(34px,6vw,54px);letter-spacing:4px;margin-bottom:14px;}
+.contact-box h2 span{color:var(--gold);}
+.contact-box p{color:var(--dim);font-size:13px;line-height:1.7;margin-bottom:28px;}
+.contact-items{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:28px;}
+.ci{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--dim);}
+.ci i{color:var(--gold);}
+footer{background:#000;border-top:1px solid var(--border);padding:28px 40px;text-align:center;}
+.footer-motto{font-family:"Anton",sans-serif;font-size:13px;letter-spacing:4px;color:var(--gold);margin-bottom:6px;}
+.footer-sub{font-size:10px;letter-spacing:2px;color:var(--dim);text-transform:uppercase;}
+.footer-dev{margin-top:10px;font-size:10px;color:#444;letter-spacing:1px;}
+@keyframes fadeInDown{from{opacity:0;transform:translateY(-40px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-logo">ELITE <span>CORP.</span></div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#fivem">FiveM Studio</a></li>
+    <li><a href="#team">Equipe</a></li>
+    <li><a href="#contact-sec">Contact</a></li>
+  </ul>
+</nav>
+<header>
+  <div class="hero-badge"><i class="fas fa-crown"></i> Blaine County — Event Planning &amp; Services</div>
+  <div class="hero-sub">ELITE CORP.</div>
+  <h1>PLUS QU UN <span>EMPIRE</span></h1>
+  <div class="hero-loc">Blaine County · Orange County · GTA RP FiveM</div>
+  <div class="hero-divider"></div>
+  <p class="hero-desc">Plus qu une entreprise, une communaute. Securite, evenementiel, aventure, media et developpement FiveM — Elite Corp. est au service de Blaine County.</p>
+  <div class="hero-btns">
+    <a href="#services" class="btn-gold"><i class="fas fa-star"></i> Nos Services</a>
+    <a href="#fivem" class="btn-purple"><i class="fas fa-gamepad"></i> FiveM Studio</a>
+    <a href="#team" class="btn-outline">Notre Equipe</a>
+  </div>
+</header>
+<section id="services" style="background:#111;">
+  <div class="sec-label">Ce que nous faisons</div>
+  <h2 class="sec-title">NOS <span>SERVICES</span></h2>
+  <p class="sec-desc">Elite Corp. couvre tous les secteurs essentiels de Blaine County. Chaque branche est une expertise a part entiere.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">🎉</div>
+      <h3>EVENEMENTIEL</h3>
+      <p>Organisation de soirees RP, shows, galas et evenements VIP. Des experiences memorables pour votre communaute.</p>
+      <div class="card-tags"><span class="tag">Soirees</span><span class="tag">VIP</span><span class="tag">Shows</span></div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🛡️</div>
+      <h3>SECURITE</h3>
+      <p>Protection rapprochee, escortes VIP, surveillance et intervention rapide. Votre securite, notre priorite absolue.</p>
+      <div class="card-tags"><span class="tag">Protection</span><span class="tag">Escorte</span><span class="tag">24/7</span></div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🚁</div>
+      <h3>AVENTURES</h3>
+      <p>Explorations extremes terre, mer et air. Decouverte de Blaine County sous toutes ses formes pour les amateurs de sensations.</p>
+      <div class="card-tags"><span class="tag">Terre</span><span class="tag">Mer</span><span class="tag">Air</span></div>
+    </div>
+    <div class="card">
+      <div class="card-icon">📰</div>
+      <h3>MEDIA</h3>
+      <p>Blaine County Chronicles — le journal de votre ville. Actus, interviews, focus sur les entreprises et evenements RP.</p>
+      <div class="card-tags"><span class="tag">Journal</span><span class="tag">Actus</span><span class="tag">RP</span></div>
+    </div>
+    <div class="card">
+      <div class="card-icon">🎭</div>
+      <h3>ANIMATION</h3>
+      <p>Performances, danses, shows immersifs et ambiances uniques. Elite Corp. anime chaque evenement avec passion.</p>
+      <div class="card-tags"><span class="tag">Danse</span><span class="tag">Shows</span><span class="tag">Immersif</span></div>
+    </div>
+    <div class="card">
+      <div class="card-icon">⭐</div>
+      <h3>SUR MESURE</h3>
+      <p>Prestations adaptees a vos besoins specifiques, partout dans Blaine County. Chaque client est unique.</p>
+      <div class="card-tags"><span class="tag">Custom</span><span class="tag">Flexible</span><span class="tag">Premium</span></div>
+    </div>
+  </div>
+</section>
+<section id="fivem">
+  <div style="max-width:800px;margin:0 auto 50px;text-align:center;">
+    <div class="new-badge"><i class="fas fa-rocket"></i> Nouvelle Branche — En Developpement</div>
+    <div class="sec-label purple">Elite Corp. FiveM Studio</div>
+    <h2 class="sec-title">FIVEM <span class="purple">STUDIO</span></h2>
+    <p class="sec-desc">Creation d applications et scripts FiveM sur mesure. Des experiences de jeu uniques pour tous types d evenements — soirees entre amis, tournois, jeux de groupe et RP immersif.</p>
+  </div>
+  <div class="grid">
+    <div class="card purple-card">
+      <div class="card-icon">🎯</div>
+      <h3>SUR MESURE</h3>
+      <p>Scripts developpes selon vos besoins. Pas de solution generique — des apps pensees pour votre serveur.</p>
+      <div class="card-tags"><span class="tag purple">Custom</span><span class="tag purple">FiveM</span></div>
+    </div>
+    <div class="card purple-card">
+      <div class="card-icon">🎲</div>
+      <h3>JEUX DE SOIREE</h3>
+      <p>Mini-jeux, defis, tournois, quiz RP — des scripts pour animer vos soirees et passer une journee memorable avec vos amis.</p>
+      <div class="card-tags"><span class="tag purple">Mini-jeux</span><span class="tag purple">Fun</span></div>
+    </div>
+    <div class="card purple-card">
+      <div class="card-icon">🌆</div>
+      <h3>EVENEMENTS RP</h3>
+      <p>Courses, braquages organises, ceremonies, chasses au tresor. Tout pour un RP de qualite et immersif.</p>
+      <div class="card-tags"><span class="tag purple">RP</span><span class="tag purple">Immersif</span></div>
+    </div>
+    <div class="card purple-card">
+      <div class="card-icon">⚡</div>
+      <h3>PERFORMANCE</h3>
+      <p>Scripts optimises, code propre et leger. Compatible ESX et QBCore. Aucun impact sur les perfs serveur.</p>
+      <div class="card-tags"><span class="tag purple">ESX</span><span class="tag purple">QBCore</span></div>
+    </div>
+    <div class="card purple-card">
+      <div class="card-icon">🔒</div>
+      <h3>SECURISE</h3>
+      <p>Anti-exploit, gestion des permissions et securite serveur integrees dans chaque application livree.</p>
+      <div class="card-tags"><span class="tag purple">Anti-exploit</span><span class="tag purple">Secure</span></div>
+    </div>
+    <div class="card purple-card">
+      <div class="card-icon">🤝</div>
+      <h3>SUPPORT</h3>
+      <p>Accompagnement installation, corrections et mises a jour. Le FiveM Studio reste disponible apres livraison.</p>
+      <div class="card-tags"><span class="tag purple">Support</span><span class="tag purple">Updates</span></div>
+    </div>
+  </div>
+  <div class="event-showcase">
+    <h3>�� CATALOGUE D EVENEMENTS</h3>
+    <p style="text-align:center;color:var(--dim);font-size:12px;margin-bottom:6px;">Exemples de scripts disponibles a la creation</p>
+    <div class="event-grid">
+      <div class="ev-item"><div class="ei">🏎️</div><h4>COURSE URBAINE</h4><p>Circuit en ville, classement temps reel, recompenses auto</p></div>
+      <div class="ev-item"><div class="ei">🎳</div><h4>SOIREE JEUX</h4><p>Pack mini-jeux : poker, defis, quiz RP entre amis</p></div>
+      <div class="ev-item"><div class="ei">🔫</div><h4>TOURNOI PAINTBALL</h4><p>Zone combat, equipes, scores et annonces automatiques</p></div>
+      <div class="ev-item"><div class="ei">🗺️</div><h4>CHASSE AU TRESOR</h4><p>Indices en ville, enigmes et recompense finale</p></div>
+      <div class="ev-item"><div class="ei">🎤</div><h4>SOIREE KARAOKE</h4><p>Scene interactive, micro virtuel, ambiance club RP</p></div>
+      <div class="ev-item"><div class="ei">🏆</div><h4>TOURNOI CUSTOM</h4><p>Systeme modulable pour toute competition RP</p></div>
+    </div>
+  </div>
+</section>
+<section id="team">
+  <div class="sec-label">Derriere le projet</div>
+  <h2 class="sec-title">L EQUIPE <span>ELITE CORP.</span></h2>
+  <p class="sec-desc">Des passionnes qui donnent vie a Elite Corp. chaque jour. Reoxitof et Baba, c est le duo derriere le FiveM Studio.</p>
+  <div class="team-grid">
+    <div class="team-card">
+      <div class="team-avatar">👨‍💻</div>
+      <div class="team-name">REOXITOF</div>
+      <div class="team-role">Developpeur FiveM Studio</div>
+      <div class="team-alias">Alias Baba en RP · 29 ans · Streameur</div>
+      <p class="team-desc">Codeur amateur et passionne, Reoxitof est l architecte du FiveM Studio d Elite Corp. Autodidacte, il apprend en faisant et met tout son coeur dans chaque script pour que les joueurs passent un bon moment.</p>
+      <div class="skill-bars">
+        <div class="sk-row"><div class="sk-top"><span>Lua / FiveM</span><span>70%</span></div><div class="sk-bar"><div class="sk-fill fill-gold" style="width:70%"></div></div></div>
+        <div class="sk-row"><div class="sk-top"><span>JavaScript / HTML</span><span>65%</span></div><div class="sk-bar"><div class="sk-fill fill-purple" style="width:65%"></div></div></div>
+        <div class="sk-row"><div class="sk-top"><span>ESX / QBCore</span><span>60%</span></div><div class="sk-bar"><div class="sk-fill fill-gold" style="width:60%"></div></div></div>
+        <div class="sk-row"><div class="sk-top"><span>Creativite</span><span>99%</span></div><div class="sk-bar"><div class="sk-fill fill-green" style="width:99%"></div></div></div>
+      </div>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar">👑</div>
+      <div class="team-name">ELITE CORP.</div>
+      <div class="team-role">Direction & Organisation</div>
+      <div class="team-alias">Blaine County · Orange County</div>
+      <p class="team-desc">La direction d Elite Corp. coordonne toutes les branches : securite, evenementiel, aventure, media et FiveM Studio. Une vision claire, une ambition forte — faire d Elite Corp. la reference RP de Blaine County.</p>
+      <div class="card-tags" style="justify-content:center;margin-top:16px;">
+        <span class="tag">Securite</span>
+        <span class="tag">Evenementiel</span>
+        <span class="tag">Media</span>
+        <span class="tag">Aventure</span>
+        <span class="tag">FiveM</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact-sec">
+  <div class="contact-box">
+    <div class="gold-line"></div>
+    <h2>REJOINDRE <span>ELITE CORP.</span></h2>
+    <p>Vous souhaitez integrer Elite Corp., collaborer avec le FiveM Studio ou nous contacter pour un projet ? On est disponibles.</p>
+    <div class="contact-items">
+      <div class="ci"><i class="fas fa-envelope"></i><span>contact@elitecorp.rp</span></div>
+      <div class="ci"><i class="fas fa-gamepad"></i><span>FiveM Studio — Sur demande</span></div>
+      <div class="ci"><i class="fas fa-map-marker-alt"></i><span>Blaine County · Orange County</span></div>
+    </div>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+      <a href="#services" class="btn-gold"><i class="fas fa-star"></i> Nos Services</a>
+      <a href="#fivem" class="btn-purple"><i class="fas fa-gamepad"></i> FiveM Studio</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="footer-motto">LOYAUTE · DISCIPLINE · INNOVATION · EXCELLENCE</div>
+  <div class="footer-sub">Elite Corp. — Event Planning &amp; Services | Blaine County | GTA RP FiveM</div>
+  <div class="footer-dev">Developpe par Reoxitof (Baba) — Elite Corp. FiveM Studio</div>
+</footer>
+<script>
+const allCards = document.querySelectorAll(".card, .team-card");
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add("visible"); } });
+}, { threshold: 0.1 });
+allCards.forEach(c => observer.observe(c));
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "elite-corp-site",
+  "version": "1.0.0",
+  "description": "Elite Corp. - Event Planning & Services | Blaine County",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.18.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
