@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
-*{box-sizing:border-box;margin:0;padding:0;}
+*{box-sizing:border-box;margin:0;padding:0;} html{scroll-behavior:smooth;}
 body{font-family:"Poppins",sans-serif;background:#0a0a0a;color:#fff;overflow-x:hidden;}
 :root{--gold:#c9a84c;--gold2:#f0d080;--dark:#0a0a0a;--card:#111;--border:rgba(201,168,76,0.3);--dim:#9a9080;--purple:#7c3aed;--purpleL:#a78bfa;}
 ::-webkit-scrollbar{width:5px;}::-webkit-scrollbar-thumb{background:var(--gold);border-radius:99px;}
@@ -19,7 +19,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:999;display:flex;align-items:cen
 .nav-links a:hover{color:var(--gold);}
 @media(max-width:768px){nav{padding:12px 20px;}.nav-links{display:none;}}
 header{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;background:radial-gradient(ellipse at top,rgba(201,168,76,0.18),transparent 65%),#000;position:relative;overflow:hidden;}
-header::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.05) 1px,transparent 1px);background-size:50px 50px;}
+header::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(201,168,76,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.05) 1px,transparent 1px);background-size:50px 50px;}
 .hero-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 18px;border-radius:999px;border:1px solid var(--border);background:rgba(201,168,76,0.08);color:var(--gold);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;animation:fadeInDown 1s ease;}
 .logo-img{width:140px;height:140px;object-fit:contain;margin-bottom:20px;animation:fadeInDown 1.2s ease;filter:drop-shadow(0 0 30px rgba(201,168,76,0.5));}
 header h1{font-family:"Anton",sans-serif;font-size:clamp(50px,10vw,120px);letter-spacing:6px;color:#fff;text-shadow:0 0 60px rgba(201,168,76,0.4);animation:fadeInDown 1.4s ease;line-height:1;}
@@ -28,7 +28,7 @@ header h1 span{color:var(--gold);}
 .hero-loc{font-size:11px;letter-spacing:3px;color:var(--dim);margin-bottom:20px;animation:fadeInUp 1.7s ease;}
 .hero-divider{width:100px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto 20px;}
 .hero-desc{font-size:14px;color:var(--dim);max-width:600px;line-height:1.8;margin-bottom:32px;animation:fadeInUp 1.8s ease;}
-.hero-btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;animation:fadeInUp 2s ease;}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;animation:fadeInUp 2s ease;position:relative;z-index:2;}
 .btn-gold{padding:13px 28px;background:linear-gradient(135deg,#8a6f2e,var(--gold));border:none;border-radius:8px;color:#000;font-size:12px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;transition:all 0.2s;box-shadow:0 6px 20px rgba(201,168,76,0.3);display:inline-flex;align-items:center;gap:8px;}
 .btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(201,168,76,0.45);}
 .btn-purple{padding:13px 28px;background:linear-gradient(135deg,#4c1d95,var(--purple));border:none;border-radius:8px;color:#fff;font-size:12px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;transition:all 0.2s;box-shadow:0 6px 20px rgba(124,58,237,0.3);display:inline-flex;align-items:center;gap:8px;}
@@ -120,9 +120,9 @@ footer{background:#000;border-top:1px solid var(--border);padding:28px 40px;text
   <div class="hero-badge"><i class="fas fa-crown"></i> Blaine County — Event Planning &amp; Services</div>
   <div class="hero-sub">ELITE CORP.</div>
   <h1>PLUS QU UN <span>EMPIRE</span></h1>
-  <div class="hero-loc">Blaine County · Orange County · GTA RP FiveM</div>
+  <div class="hero-loc">Blaine County · GTA RP FiveM</div>
   <div class="hero-divider"></div>
-  <p class="hero-desc">Plus qu une entreprise, une communaute. Securite, evenementiel, aventure, media et developpement FiveM — Elite Corp. est au service de Blaine County.</p>
+  <p class="hero-desc">Plus qu une entreprise, une communaute. Securite, evenementiel, aventure et developpement FiveM — Elite Corp. est au service de Blaine County.</p>
   <div class="hero-btns">
     <a href="#services" class="btn-gold"><i class="fas fa-star"></i> Nos Services</a>
     <a href="#fivem" class="btn-purple"><i class="fas fa-gamepad"></i> FiveM Studio</a>
@@ -151,12 +151,6 @@ footer{background:#000;border-top:1px solid var(--border);padding:28px 40px;text
       <h3>AVENTURES</h3>
       <p>Explorations extremes terre, mer et air. Decouverte de Blaine County sous toutes ses formes pour les amateurs de sensations.</p>
       <div class="card-tags"><span class="tag">Terre</span><span class="tag">Mer</span><span class="tag">Air</span></div>
-    </div>
-    <div class="card">
-      <div class="card-icon">📰</div>
-      <h3>MEDIA</h3>
-      <p>Blaine County Chronicles — le journal de votre ville. Actus, interviews, focus sur les entreprises et evenements RP.</p>
-      <div class="card-tags"><span class="tag">Journal</span><span class="tag">Actus</span><span class="tag">RP</span></div>
     </div>
     <div class="card">
       <div class="card-icon">🎭</div>
@@ -252,12 +246,11 @@ footer{background:#000;border-top:1px solid var(--border);padding:28px 40px;text
       <div class="team-avatar">👑</div>
       <div class="team-name">ELITE CORP.</div>
       <div class="team-role">Direction & Organisation</div>
-      <div class="team-alias">Blaine County · Orange County</div>
-      <p class="team-desc">La direction d Elite Corp. coordonne toutes les branches : securite, evenementiel, aventure, media et FiveM Studio. Une vision claire, une ambition forte — faire d Elite Corp. la reference RP de Blaine County.</p>
+      <div class="team-alias">Blaine County</div>
+      <p class="team-desc">La direction d Elite Corp. coordonne toutes les branches : securite, evenementiel, aventure et FiveM Studio. Une vision claire, une ambition forte — faire d Elite Corp. la reference RP de Blaine County.</p>
       <div class="card-tags" style="justify-content:center;margin-top:16px;">
         <span class="tag">Securite</span>
         <span class="tag">Evenementiel</span>
-        <span class="tag">Media</span>
         <span class="tag">Aventure</span>
         <span class="tag">FiveM</span>
       </div>
@@ -272,7 +265,7 @@ footer{background:#000;border-top:1px solid var(--border);padding:28px 40px;text
     <div class="contact-items">
       <div class="ci"><i class="fas fa-envelope"></i><span>contact@elitecorp.rp</span></div>
       <div class="ci"><i class="fas fa-gamepad"></i><span>FiveM Studio — Sur demande</span></div>
-      <div class="ci"><i class="fas fa-map-marker-alt"></i><span>Blaine County · Orange County</span></div>
+      <div class="ci"><i class="fas fa-map-marker-alt"></i><span>Blaine County</span></div>
     </div>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
       <a href="#services" class="btn-gold"><i class="fas fa-star"></i> Nos Services</a>
@@ -294,3 +287,5 @@ allCards.forEach(c => observer.observe(c));
 </script>
 </body>
 </html>
+
+
